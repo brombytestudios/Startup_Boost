@@ -76,6 +76,7 @@ static class Tests
         set.Invoke(null, new object[] { Path.Combine(game, "valheim.exe"), null, null, null });
         Console.WriteLine("BepInEx-Pfade: " + BepInEx.Paths.BepInExConfigPath);
         ConfigTests();
+        BundleTests.Run();
         TypeTests();
     }
 
